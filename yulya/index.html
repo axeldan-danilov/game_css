@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"> 
+    <script src="js/script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="game-reset"></div>
+    <div class="game-field">
+    <div class="target target-1"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="67"></div>
+    <div class="target target-2"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="85"></div>
+    <div class="target target-3"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="50"></div>
+    <div class="target target-4"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="67"></div>
+    <div class="target target-5"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="85"></div>
+    <div class="target target-6"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="50"></div>
+    <div class="target target-7"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="67"></div>
+    <div class="target target-8"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="85"></div>
+    <div class="target target-9"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="50"></div>
+    <div class="target target-10"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="67"></div>
+    <div class="target target-11"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="85"></div>
+    <div class="target target-12"><img src="images/coin-flip-59.gif" alt="vfytnrf" width="50"></div>    
+    
+    <script>
+document.querySelectorAll('.target').forEach(target => {
+    target.addEventListener('click', function() {
+        this.classList.add('hit');
+    });
+});
+</script>
+<button class="game-reset" onclick="location.reload()">
+    Заново
+</button>
+
+<script>
+// Обработка кликов по целям
+let score = 0;
+document.querySelectorAll('.target').forEach(target => {
+    target.addEventListener('click', function() {
+        if (!this.classList.contains('hit')) {
+            this.classList.add('hit');
+            score++;
+            document.getElementById('score').textContent = score;
+        }
+    });
+});
+
+// Перезапуск игры
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,113 @@
+.game-field {
+    position: relative;
+    width: 1500px;
+    height: 750px;
+    overflow: hidden; 
+    background: url(images/ii.gif) no-repeat center/cover;
+     user-select: none;
+}
+.target {
+    position: absolute;
+    cursor: pointer;
+    font-size: 40px;
+}
+
+@keyframes moveRight {
+    0% { left: -60px; top: 50%; }
+    100% { left: calc(100% + 60px); top: 50%; }
+}
+
+
+@keyframes moveLeft {
+    0% { left: calc(100% + 60px); top: 30%; }
+    100% { left: -60px; top: 30%; }
+}
+
+
+@keyframes moveDown {
+    0% { left: 30%; top: -60px; }
+    100% { left: 30%; top: calc(100% + 60px); }
+}
+
+
+@keyframes moveUp {
+    0% { left: 70%; top: calc(100% + 60px); }
+    100% { left: 70%; top: -60px; }
+}
+
+@keyframes moveDiagonal1 {
+    0% { left: -60px; top: -60px; }
+    100% { left: calc(100% + 60px); top: calc(100% + 60px); }
+}
+
+@keyframes moveDiagonal2 {
+    0% { left: -60px; top: 100%; }
+    100% { left: 100%; top: -60px; }
+}
+
+@keyframes moveZigzag {
+    0% { left: -60px; top: 50%; }
+    25% { left: 25%; top: 10%; }
+    50% { left: 50%; top: 80%; }
+    75% { left: 75%; top: 20%; }
+    100% { left: calc(100% + 60px); top: 50%; }
+}
+
+.target-1 { animation: moveRight 6s linear infinite; }
+.target-2 { animation: moveLeft 7s linear infinite; }
+.target-3 { animation: moveDown 8s linear infinite; }
+.target-4 { animation: moveUp 9s linear infinite; }
+.target-5 { animation: moveDiagonal1 10s linear infinite; }
+.target-6 { animation: moveDiagonal2 11s linear infinite; }
+.target-7 { animation: moveZigzag 8s linear infinite; }
+.target-8 { animation: moveRight 9s linear infinite; }
+.target-9 { animation: moveDown 10s linear infinite; }
+.target-10 { animation: moveLeft 11s linear infinite; }
+.target-11 { animation: moveDiagonal1 12s linear infinite; }
+.target-12 { animation: moveUp 13s linear infinite; }
+.target-13 { animation: moveRight 14s linear infinite; }
+.target-14 { animation: moveLeft 15s linear infinite; }
+.target-15 { animation: moveDown 16s linear infinite; }
+.target-16 { animation: moveUp 17s linear infinite; }
+.target-17 { animation: moveDiagonal1 18s linear infinite; }
+.target-18 { animation: moveDiagonal2 19s linear infinite; }
+.target-19 { animation: moveZigzag 20s linear infinite; }
+.target-20 { animation: moveRight 21s linear infinite; }
+.target-21 { animation: moveDown 22s linear infinite; }
+.target-22 { animation: moveLeft 23s linear infinite; }
+.target-23 { animation: moveDiagonal1 24s linear infinite; }
+.target-24 { animation: moveUp 25s linear infinite; }
+
+.target-1 { animation-delay: 0s; }
+.target-2 { animation-delay: 1s; }
+.target-3 { animation-delay: 2s; }
+.target-4 { animation-delay: 3s; }
+.target-5 { animation-delay: 0.5s; }
+.target-6 { animation-delay: 1.5s; }
+.target-7 { animation-delay: 2.5s; }
+.target-8 { animation-delay: 3.5s; }
+.target-9 { animation-delay: 4s; }
+.target-10 { animation-delay: 0.8s; }
+.target-11 { animation-delay: 1.8s; }
+.target-12 { animation-delay: 2.8s; }
+.target-13 { animation-delay: 1s; }
+.target-14 { animation-delay: 2s; }
+.target-15 { animation-delay: 3s; }
+.target-16 { animation-delay: 4s; }
+.target-17 { animation-delay: 1.5s; }
+.target-18 { animation-delay: 2.5s; }
+.target-19 { animation-delay: 3.5s; }
+.target-20 { animation-delay: 4.5s; }
+.target-24 { animation-delay: 5s; }
+.target.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+}
+.target.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+}
