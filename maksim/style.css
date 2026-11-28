@@ -1,0 +1,230 @@
+.game-field {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    background: url(image/pole.webp)no-repeat center/cover;
+    /* Скрываем выходящие объекты */
+}
+
+.target {
+    position: absolute;
+    cursor: pointer;
+    font-size: 40px;
+}
+
+/* Зигзаг */
+@keyframes moveZigzag {
+    0% {
+        left: -60px;
+        top: 200px;
+    }
+
+    25% {
+        left: 25%;
+        top: 80px;
+    }
+
+    50% {
+        left: 50%;
+        top: 320px;
+    }
+
+    75% {
+        left: 75%;
+        top: 80px;
+    }
+
+    100% {
+        left: calc(100% + 60px);
+        top: 200px;
+    }
+}
+@keyframes moveZigzag1 {
+    0% {
+        right: -60px;
+        top: 200px;
+    }
+
+    25% {
+        right: 25%;
+        top: 80px;
+    }
+
+    50% {
+        right: 50%;
+        top: 320px;
+    }
+
+    75% {
+        right: 75%;
+        top: 80px;
+    }
+
+    100% {
+        right: calc(100% + 60px);
+        top: 200px;
+    }
+}
+@keyframes moveZigzag2 {
+    0% {
+        left: -60px;
+        top: 200px;
+    }
+
+    25% {
+        left: 25%;
+        top: 80px;
+    }
+
+    50% {
+        left: 50%;
+        top: 320px;
+    }
+
+    75% {
+        left: 75%;
+        top: 80px;
+    }
+
+    100% {
+        left: calc(100% + 60px);
+        top: 200px;
+    }
+}
+@keyframes moveZigzag3 {
+    0% {
+        right: -60px;
+        top: 200px;
+    }
+
+    25% {
+        right: 25%;
+        top: 80px;
+    }
+
+    50% {
+        right: 50%;
+        top: 320px;
+    }
+
+    75% {
+        right:  75%;
+        top: 80px;
+    }
+
+    100% {
+        right: calc(100% + 60px);
+        top: 200px;
+    }
+}
+@keyframes moveZigzag4 {
+    0% {
+        left: -60px;
+        top: 200px;
+    }
+
+    25% {
+        left: 25%;
+        top: 80px;
+    }
+
+    50% {
+        left: 50%;
+        top: 320px;
+    }
+
+    75% {
+        left: 75%;
+        top: 80px;
+    }
+
+    100% {
+        left: calc(100% + 60px);
+        top: 200px;
+    }
+}
+@keyframes moveZigzag5 {
+    0% {
+        right: -60px;
+        top: 200px;
+    }
+
+    25% {
+        right: 25%;
+        top: 80px;
+    }
+
+    50% {
+        right: 50%;
+        top: 320px;
+    }
+
+    75% {
+        right: 75%;
+        top: 80px;
+    }
+
+    100% {
+        right: calc(100% + 60px);
+        top: 200px;
+    }
+}
+
+.target-1 {
+    width: 100px;
+    height: 100px;
+    background: url(image/ronaldo.webp) no-repeat center/cover;
+    animation: moveZigzag 7s linear infinite;
+}
+
+.target-2 {
+    width: 100px;
+    height: 100px;
+    background: url(image/messi.webp) no-repeat center/cover;
+    animation: moveZigzag1 6s linear infinite;
+}
+
+.target-3 {
+    width: 100px;
+    height: 100px;
+    background: url(image/vini.webp) no-repeat center/cover;
+    animation: moveZigzag2 9s linear infinite;
+}
+
+.target-4 {
+    width: 100px;
+    height: 100px;
+    background: url(image/yamal.webp) no-repeat center/cover;
+    animation: moveZigzag3 10s linear infinite;
+}
+
+.target-5 {
+    width: 100px;
+    height: 100px;
+    background: url(image/neymar.webp) no-repeat center/cover;
+    animation: moveZigzag4 8s linear infinite;
+}
+
+.target-6 {
+    width: 100px;
+    height: 100px;
+    background: url(image/onana.webp) no-repeat center/cover;
+    animation: moveZigzag5 5s linear infinite;
+}
+
+.target.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+}
+@font-face {
+  font-family: "sixseven";
+  src: url("fonts/Buran USSR.ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: "sixseven", sans-serif;
+}

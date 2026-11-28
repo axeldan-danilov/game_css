@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="game-field">
+        <!-- Здесь будут летать цели -->
+        <div class="game-field">
+            <div class="target target-1"></div>
+            <div class="target target-2"></div>
+            <div class="target target-3"></div>
+            <div class="target target-4"></div>
+            <div class="target target-5"></div>
+        </div>
+    </div>
+
+    <div class="game-score">Счёт: <span id="score">0</span></div>
+    <button class="game-reset" onclick="location.reload()">
+        🔄 Перезапуск
+    </button>
+    <script>
+        // Обработка кликов по целям
+        let score = 0;
+        document.querySelectorAll('.target').forEach(target => {
+            target.addEventListener('click', function () {
+                if (!this.classList.contains('hit')) {
+                    this.classList.add('hit');
+                    score++;
+                    document.getElementById('score').textContent = score;
+                }
+            });
+        });
+
+        // Перезапуск игры
+        function resetGame() {
+            document.querySelectorAll('.target').forEach(target => {
+                target.classList.remove('hit');
+            });
+            score = 0;
+            document.getElementById('score').textContent = score;
+        }
+    </script>
+</body>
+
+</html>

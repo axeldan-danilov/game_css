@@ -1,0 +1,196 @@
+.target-1 {
+    width: 100px;
+    height: 100px;
+    background: url(img/scp.png) no-repeat center/cover;
+
+    animation: moveHorizontal 6s linear infinite;
+
+    @keyframes moveHorizontal {
+        0% {
+            left: -60px;
+            top: 50px;
+        }
+
+        100% {
+            left: calc(100% + 60px);
+            top: 50px;
+        }
+    }
+
+}
+
+.target-2 {
+    width: 100px;
+    height: 100px;
+    background: url(img/karp_koi.png);
+    animation: moveDiagonal 7s linear infinite;
+
+    @keyframes moveDiagonal {
+        0% {
+            left: -60px;
+            top: 300px;
+        }
+
+        100% {
+            left: calc(100% + 60px);
+            top: 50px;
+        }
+    }
+}
+
+.target-3 {
+    width: 100px;
+    height: 100px;
+    background: url(img/bobr.png);
+    animation: moveZigzag 8s linear infinite;
+
+    @keyframes moveZigzag {
+        0% {
+            left: -60px;
+            top: 200px;
+        }
+
+        25% {
+            left: 25%;
+            top: 80px;
+        }
+
+        50% {
+            left: 50%;
+            top: 320px;
+        }
+
+        75% {
+            left: 75%;
+            top: 80px;
+        }
+
+        100% {
+            left: calc(100% + 60px);
+            top: 200px;
+        }
+    }
+}
+
+.target-4 {
+    width: 100px;
+    height: 100px;
+    background: url(img/terminator.png);
+    animation: moveCircle 5s linear infinite;
+
+    @keyframes moveCircle {
+        0% {
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(0deg) translateX(120px) rotate(0deg);
+        }
+
+        100% {
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%) rotate(360deg) translateX(120px) rotate(-360deg);
+        }
+    }
+}
+
+.target-5 {
+    width: 100px;
+    height: 100px;
+    background: url(img/wolf.png);
+    animation: moveBounce 6s ease-in-out infinite;
+
+    @keyframes moveBounce {
+        0% {
+            left: 10%;
+            top: 50px;
+        }
+
+        25% {
+            left: 30%;
+            top: 300px;
+        }
+
+        50% {
+            left: 50%;
+            top: 50px;
+        }
+
+        75% {
+            left: 70%;
+            top: 300px;
+        }
+
+        100% {
+            left: 90%;
+            top: 50px;
+        }
+    }
+
+}
+
+
+.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+    transition: all 0.3s;
+}
+
+.game-field {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #1a1f1b;
+    overflow: hidden;
+}
+
+.target {
+    position: absolute;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.target-5 {
+    width: 100px;
+    height: 100px;
+    background: url(img/wolf.png);
+    animation: moveBounce 6s ease-in-out infinite;
+}
+
+
+.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+    transition: all 0.3s;
+}
+
+.game-field {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #1a1f1b;
+    overflow: hidden;
+}
+
+.target {
+    position: absolute;
+    font-size: 40px;
+    cursor: pointer;
+}
