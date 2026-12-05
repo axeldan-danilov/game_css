@@ -1,0 +1,151 @@
+.game-field {
+    position: relative;
+    width: 100%;
+    height: 1000px;
+    background: url(image/les.png) no-repeat center/cover;
+    overflow: hidden;
+    user-select: none;
+}
+body {
+    cursor: url(image/belochka.cur), auto;
+}
+.target {
+    position: absolute;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+@keyframes moveHorizontal {
+    0%   { left: -60px; top: 50px; }
+    100% { left: calc(100% + 60px); top: 50px; }
+}
+@keyframes moveDiagonal {
+    0%   { left: -60px; top: 300px; }
+    100% { left: calc(100% + 60px); top: 50px; }
+}
+@keyframes moveZigzag {
+    0%   { left: -60px; top: 200px; }
+    25%  { left: 25%; top: 80px; }
+    50%  { left: 50%; top: 320px; }
+    75%  { left: 75%; top: 80px; }
+    100% { left: calc(100% + 60px); top: 200px; }
+}
+@keyframes moveCircle {
+    0% {
+        left: 50%; top: 50%;
+        transform: translate(-50%, -50%) rotate(0deg) translateX(120px) rotate(0deg);
+    }
+    100% {
+        left: 50%; top: 50%;
+        transform: translate(-50%, -50%) rotate(360deg) translateX(120px) rotate(-360deg);
+    }
+}
+@keyframes moveBounce {
+    0%   { left: 10%; top: 50px; }
+    25%  { left: 30%; top: 300px; }
+    50%  { left: 50%; top: 50px; }
+    75%  { left: 70%; top: 300px; }
+    100% { left: 90%; top: 50px; }
+}
+
+.target-2 { 
+    animation: moveHorizontal 5s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px;
+}
+.target-1 { animation: moveDiagonal 3s linear infinite; 
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px;}
+.target-3 { animation: moveZigzag 7s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-5 { animation: moveBounce 7.5s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-6 { animation: moveHorizontal 8.9s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-7 { animation: moveDiagonal 8s linear infinite; 
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px;}
+.target-8 { animation: moveZigzag 10s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-10 { animation: moveBounce 4s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-11 { animation: moveDiagonal 7s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-12 { animation: moveZigzag 8.4s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-14 { animation: moveBounce 6.3s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-15 { animation: moveDiagonal 4.3s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-16 { animation: moveZigzag 5.5s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-18 { animation: moveBounce 6.8s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-19 { animation: moveDiagonal 10.7s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-20 { animation: moveZigzag 9.7s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-22 { animation: moveBounce 2.7s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-23 { animation: moveDiagonal 5.8s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-24 { animation: moveZigzag 7.0s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-26 { animation: moveBounce 9.1s ease-in-out infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-27 { animation: moveDiagonal 4.7s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-28 { animation: moveZigzag 10s linear infinite;
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px; }
+.target-30 { animation: moveBounce s ease-in-out infinite; 
+    background: url(image/shishka.png) no-repeat center/cover;
+    width: 100px;
+    height: 100px;}
+.hit {
+    animation-play-state: paused;
+    opacity: 0;
+    transform: scale(0) rotate(360deg);
+    pointer-events: none;
+    transition: all 0.3s;
+}
